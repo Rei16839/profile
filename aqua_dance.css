@@ -1,0 +1,308 @@
+@charset "utf-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #010610 0%, #00132a 40%, #00050d 100%);
+    background-attachment: fixed;
+    color: #e0f2fe;
+    font-family: 'Times New Roman', 'Yu Mincho', '游明朝', 'MS Mincho', serif;
+    line-height: 1.8;
+    padding: 40px 20px;
+    overflow-x: hidden;
+}
+
+.opening-curtain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000308;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeOutCurtain 3.5s cubic-bezier(0.7, 0, 0.3, 1) forwards;
+    pointer-events: none;
+}
+
+.opening-text {
+    font-size: 32px;
+    color: #ffffff;
+    letter-spacing: 6px;
+    font-weight: bold;
+    text-shadow: 0 0 15px #00a2ff;
+    animation: fadeInOutText 3.0s ease-in-out forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInOutText {
+    0% { opacity: 0; filter: blur(6px); transform: scale(0.95); }
+    30% { opacity: 1; filter: blur(0); transform: scale(1); }
+    70% { opacity: 1; filter: blur(0); transform: scale(1); }
+    100% { opacity: 0; filter: blur(4px); }
+}
+
+@keyframes fadeOutCurtain {
+    0% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0; visibility: hidden; }
+}
+
+.aquarium-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: rgba(2, 8, 20, 0.85);
+    padding: 50px 40px;
+    border: 1px solid #004477;
+    border-radius: 16px;
+    box-shadow: 0 0 40px rgba(0, 162, 255, 0.12);
+    opacity: 0;
+    animation: showMainContent 1.5s ease-out 3.2s forwards;
+}
+
+@keyframes showMainContent {
+    to { opacity: 1; }
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.game-title {
+    font-size: 40px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 15px #00a2ff, 0 0 30px #0044ff;
+    letter-spacing: 3px;
+}
+
+.tagline {
+    font-size: 13px;
+    color: #00d2ff;
+    margin-top: 10px;
+    letter-spacing: 3px;
+}
+
+.water-image-box {
+    width: 100%;
+    margin-bottom: 40px;
+    border: 1px solid #002b55;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.game-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.water-image-box:hover .game-img {
+    transform: scale(1.03);
+}
+
+.intro-section h2,
+.story-section h2 {
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #005599;
+    padding-bottom: 8px;
+    display: inline-block;
+    text-shadow: 0 0 8px rgba(0, 162, 255, 0.5);
+}
+
+.intro-section p,
+.story-section p {
+    font-size: 16px;
+    color: #bae6fd;
+    margin-bottom: 40px;
+    text-align: justify;
+}
+
+.characters-section h3,
+.points-section h3 {
+    font-size: 20px;
+    color: #00d2ff;
+    margin-bottom: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: 1f 1f;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 45px;
+}
+
+.char-card {
+    background-color: rgba(1, 10, 26, 0.7);
+    border: 1px solid #003366;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.char-card:hover {
+    border-color: #00a2ff;
+    box-shadow: 0 0 15px rgba(0, 162, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.char-name {
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 12px;
+    border-left: 3px solid #00a2ff;
+    border-right: 3px solid #00a2ff;
+    display: inline-block;
+    padding: 0 12px;
+}
+
+.char-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.char-desc {
+    font-size: 13px;
+    color: #93c5fd;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.points-section ul {
+    list-style-type: none;
+    margin-bottom: 40px;
+}
+
+.points-section li {
+    margin-bottom: 14px;
+    position: relative;
+    padding-left: 25px;
+    font-size: 15px;
+    color: #bae6fd;
+}
+
+.points-section li::before {
+    content: "💧";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    font-size: 11px;
+}
+
+.game-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #002b55;
+}
+
+.back-link {
+    display: inline-block;
+    color: #00d2ff;
+    text-decoration: none;
+    font-size: 15px;
+    border: 1px solid #005588;
+    padding: 12px 35px;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+}
+
+.back-link:hover {
+    background-color: #001a3a;
+    color: #ffffff;
+    border-color: #00a2ff;
+    box-shadow: 0 0 20px rgba(0, 162, 255, 0.4);
+}
+
+.scroll-fade {
+    opacity: 0;
+    animation: scrollFadeIn 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.game-header.scroll-fade       { animation-delay: 3.5s; }
+.main-visual.scroll-fade       { animation-delay: 3.8s; }
+.intro-section.scroll-fade     { animation-delay: 4.1s; }
+.story-section.scroll-fade     { animation-delay: 4.4s; }
+.characters-section.scroll-fade { animation-delay: 4.7s; }
+.points-section.scroll-fade    { animation-delay: 5.0s; }
+.game-footer.scroll-fade       { animation-delay: 5.3s; }
+
+@keyframes scrollFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .aquarium-container {
+        padding: 30px 15px;
+        margin: 10px auto;
+    }
+
+    .opening-text {
+        font-size: 24px;
+        letter-spacing: 4px;
+    }
+
+    .game-title {
+        font-size: 26px;
+    }
+
+    .intro-section h2,
+    .story-section h2 {
+        font-size: 18px;
+    }
+
+    .character-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .char-card {
+        padding: 10px;
+    }
+
+    .char-name {
+        font-size: 13px;
+        padding: 0 4px;
+    }
+
+    .char-desc {
+        font-size: 11px;
+    }
+    
+    .back-link {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}

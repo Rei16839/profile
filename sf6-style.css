@@ -1,0 +1,207 @@
+@charset "utf-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle, #1a1a2e 0%, #0a0a0f 100%);
+    color: #fff;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.sf6-container {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.sf6-title {
+    font-family: 'Dela Gothic One', sans-serif;
+    text-align: center;
+    font-size: 38px;
+    color: #fff;
+    text-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    line-height: 1.2;
+}
+
+.sf6-title .sub-title {
+    font-size: 20px;
+    color: #ffcc00;
+    text-shadow: 0 0 8px #ffcc00;
+}
+
+.image-box {
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto 25px auto;
+    border: 3px solid #ff0055;
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.4);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.section-title {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 18px;
+    color: #ffcc00;
+    margin-bottom: 10px;
+    text-align: center;
+    border-bottom: 2px solid #ffcc00;
+    display: inline-block;
+    width: 100%;
+    padding-bottom: 5px;
+}
+
+.status-card {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #333;
+    border-top: 4px solid #ff0055;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.status-header {
+    font-family: 'Dela Gothic One', sans-serif;
+    color: #888;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.status-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #222;
+}
+
+.label {
+    font-size: 14px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.value {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.character-name {
+    font-family: 'Yuji Syuku', serif;
+    color: #ff3333;
+    font-size: 24px;
+    text-shadow: 0 0 5px rgba(255, 51, 51, 0.5);
+}
+
+.control-type {
+    background-color: #ff0055;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.rank-diamond {
+    color: #00ffff;
+    font-family: 'Dela Gothic One', sans-serif;
+    text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+}
+
+.char-img {
+    border-color: #ff3333;
+    box-shadow: 0 0 15px rgba(255, 51, 51, 0.3);
+    max-width: 240px;
+    max-height: 280px;
+}
+
+.char-img img {
+    width: 100%;
+    height: 100%;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+.favorite-move-section {
+    padding: 20px 10px;
+    border-bottom: 2px solid #333; 
+}
+
+.execution-move {
+    font-family: 'Georgia', 'Hiragino Mincho ProN', 'MS Mincho', serif; 
+    font-size: 34px; 
+    color: #ffffff; 
+    font-weight: bold;
+    letter-spacing: 6px; 
+    text-shadow: 
+        0 0 5px rgba(0, 0, 0, 0.9),
+        0 0 15px rgba(255, 255, 255, 0.2), 
+        2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+.back-link-box {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.back-link {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: #ffcc00;
+}
+
+@media screen and (max-width: 576px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .sf6-title {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .sf6-title .sub-title {
+        font-size: 16px;
+        display: block;
+        margin-top: 5px;
+    }
+
+    .status-card {
+        padding: 15px 10px;
+    }
+
+    .status-item {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+        text-align: center;
+        padding: 12px 5px;
+    }
+
+    .execution-move {
+        font-size: 24px;
+        letter-spacing: 3px;
+    }
+}

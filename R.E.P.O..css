@@ -1,0 +1,150 @@
+@charset "utf-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #e5e5e5;
+    font-family: 'Times New Roman', 'Yu Mincho', '游明朝', 'MS Mincho', serif;
+    line-height: 1.8;
+    padding: 40px 20px;
+}
+
+.horror-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #12141c;
+    padding: 30px;
+    border: 1px solid #330000;
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.1);
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.glitch-text {
+    font-size: 42px;
+    color: #cc0000;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.tagline {
+    font-size: 14px;
+    color: #888;
+    margin-top: 5px;
+}
+
+.image-wrapper {
+    width: 100%;
+    margin-bottom: 30px;
+    border: 2px solid #222;
+    background-color: #000;
+}
+
+.game-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: grayscale(20%) contrast(110%);
+}
+
+.intro-section h2 {
+    font-size: 22px;
+    color: #ff3333;
+    margin-bottom: 15px;
+    border-left: 3px solid #cc0000;
+    padding-left: 10px;
+}
+
+.intro-section p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.points-section h3 {
+    font-size: 18px;
+    color: #aa0000;
+    margin-bottom: 10px;
+}
+
+.points-section ul {
+    list-style-type: none;
+    padding-left: 5px;
+}
+
+.points-section li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.points-section li::before {
+    content: "†";
+    color: #cc0000;
+    position: absolute;
+    left: 0;
+    top: -2px;
+    font-weight: bold;
+}
+
+.game-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px dashed #330000;
+}
+
+.back-link {
+    display: inline-block;
+    color: #888;
+    text-decoration: none;
+    font-size: 15px;
+    border: 1px solid #330000;
+    padding: 10px 24px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    color: #ff3333;
+    border-color: #ff3333;
+    background-color: #1a0000;
+    text-shadow: 0 0 8px #ff0000;
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.3);
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .horror-container {
+        padding: 20px 15px;
+    }
+
+    .glitch-text {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .intro-section h2 {
+        font-size: 18px;
+    }
+
+    .intro-section p, 
+    .points-section li {
+        font-size: 15px;
+    }
+    .back-link {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}
